@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Suraksha Shield",
+  "description": "Suraksha Shield is a highly polished, production-ready women safety hub featuring speed-of-light SOS alerting, voice-activated safety trigger keywords, live route hazard meter tracking, offline hazard signaling, secure evidence vaults, and an advanced AI safety pilot using Gemini for localized guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
